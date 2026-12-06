@@ -1,12 +1,49 @@
 {
-  "catalog_version": 1,
-  "announcement": "Kanlı Ay ufukta yükseliyor. Thal-Eryn nöbetçileri hazır olsun.",
+  "catalog_version": 2,
+  "announcement": "☾ Canlı Vitrin Testi: Kızıl Tutulma Zırhı 48 saatliğine vitrinde!",
   "featured_offer": {
-    "product_id": "eryndor_costume_eclipse",
-    "costume_id": "costume_eclipse",
-    "badge_text": "YENİ",
-    "fallback_price": "$0.99",
-    "active": false
+    "product_id": "eryndor_costume_kizil_tutulma",
+    "costume_id": "costume_kizil_tutulma",
+    "badge_text": "CANLI",
+    "fallback_price": "$1.49",
+    "starts_at_utc": "2026-12-06T18:20:00Z",
+    "ends_at_utc": "2026-12-08T18:25:00Z",
+    "active": true
   },
-  "remote_costumes": []
+  "remote_costumes": [
+    {
+      "id": "costume_kizil_tutulma",
+      "name": "Kızıl Tutulma Zırhı",
+      "slot": "body",
+      "rarity": "legendary",
+      "source": "store",
+      "product_id": "eryndor_costume_kizil_tutulma",
+      "fallback_price": "$1.49",
+      "badge_text": "CANLI",
+      "starts_at_utc": "2026-12-06T18:20:00Z",
+      "ends_at_utc": "2026-12-08T18:25:00Z",
+      "accountWide": true,
+      "preservePlusGlow": true,
+      "rigPrefix": "aeloria",
+      "tint": "#f43f5e",
+      "backTint": "#9f1239",
+      "capeTint": "#be123c",
+      "partOverrides": {
+        "torsoH": 37.5,
+        "torsoOffset": [0.0, -0.43],
+        "frontPauldronH": 24.5,
+        "backPauldronH": 20.5,
+        "pauldronOffset": [-0.08, -0.02],
+        "backPauldronOffset": [-0.04, -0.02]
+      },
+      "description": "Canlı sunucudan OTA ile indirilen Kızıl Tutulma tören zırhı. Saf kozmetiktir, istatistik etkilemez.",
+      "unlockHint": "Süreli Canlı Vitrin teklifi (48 saat).",
+      "icon_url": "https://eryndor47.github.io/eryndor-live/assets/costumes/kizil_tutulma_icon.png",
+      "sprite_url": "https://eryndor47.github.io/eryndor-live/assets/costumes/kizil_tutulma_torso.png",
+      "parts_urls": {
+        "torso": "https://eryndor47.github.io/eryndor-live/assets/costumes/kizil_tutulma_torso.png",
+        "cape": "https://eryndor47.github.io/eryndor-live/assets/costumes/kizil_tutulma_cape.png"
+      }
+    }
+  ]
 }
