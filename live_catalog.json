@@ -1,0 +1,12 @@
+{
+  "catalog_version": 1,
+  "announcement": "Kanlı Ay ufukta yükseliyor. Thal-Eryn nöbetçileri hazır olsun.",
+  "featured_offer": {
+    "product_id": "eryndor_costume_eclipse",
+    "costume_id": "costume_eclipse",
+    "badge_text": "YENİ",
+    "fallback_price": "$0.99",
+    "active": false
+  },
+  "remote_costumes": []
+}
